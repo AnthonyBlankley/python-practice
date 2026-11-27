@@ -1,18 +1,15 @@
 # Python Practice
 
-My Python learning repository.
+This repository contains my Python practice projects and exercises as I learn programming.
 
-## Projects
+## Current Projects
 - Calculator
-- Number Guessing Game
-- Password Generator
 
-## Topics Covered
+## Currently Learning
 - Variables
-- Loops
-- Functions
-- Lists
-- Dictionaries
+- User Input
+- Basic Math Operations
+- Conditional Statements
 
 ## Goal
-Build programming skills for future IT and computer systems roles.
+Continue building Python skills through hands-on projects.
