@@ -9,7 +9,7 @@ This repository contains my Python practice projects and exercises as I learn pr
 - Variables
 - User Input
 - Basic Math Operations
-- Conditional Statements
+- Conditional Statements including loops (infinite while loop)
 
 ## Goal
 Continue building Python skills through hands-on projects.
